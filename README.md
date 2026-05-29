@@ -39,7 +39,7 @@ bun install
 El archivo `.env.local` ya contiene la API key de Google Maps:
 
 ```env
-NEXT_PUBLIC_GOOGLE_MAPS_API_KEY=AIzaSyAOV_YW0C6tMmjJpy7gK3XAqJ5kf90YXBI
+NEXT_PUBLIC_GOOGLE_MAPS_API_KEY=eufhaugshegeagaegfaugfwau
 ```
 
 > Asegúrate de habilitar la **Maps JavaScript API** en tu proyecto de Google Cloud Console.
